@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>test</title>
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+      color: white;
+      font-family: sans-serif;
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .main-message {
+      font-size: 3rem;
+      margin-bottom: 2rem;
+    }
+
+    marquee {
+      font-size: 2rem;
+      color: violet;
+      width: 100%;
+    }
+  </style>
+</head>
+<body>
+  <div class="main-message">Hello</div>
+  <marquee behavior="scroll" direction="left" scrollamount="15">
+    👋 Hello and Welcome to the Express App! 🚀
+  </marquee>
+</body>
+</html>
