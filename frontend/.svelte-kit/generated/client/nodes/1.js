@@ -1,0 +1,1 @@
+export { default as component } from "../../../../node_modules/.pnpm/@sveltejs+kit@2.26.0_@svelt_01a384dbc27eb3c312be0c24b8e89e8d/node_modules/@sveltejs/kit/src/runtime/components/svelte-5/error.svelte";
